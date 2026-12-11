@@ -2,7 +2,7 @@
 # Cross-build larp.exe (Windows PE, run under Proton) on Linux without cargo-xwin or dxc.
 #
 #   MSVC_SYSROOT=/path/to/msvc-sysroot SHADER_SEED=/path/to/Larp/bin/shader-replace \
-#     tools/unified/cross-build.sh
+#     tools/nuggified/cross-build.sh
 #
 # MSVC_SYSROOT  folder with VC/ and "Windows Kits/" (for example made by xwin); passed as /winsysroot.
 # SHADER_SEED   an official package's bin/shader-replace/ (compiled replacement shaders). Copied into
@@ -33,7 +33,7 @@ export CXXFLAGS_x86_64_pc_windows_msvc="$CFLAGS_x86_64_pc_windows_msvc"
 export DXC="${DXC:-/nonexistent-dxc}"   # fail loudly if a shader would really need compiling
 if [[ "${1:-}" == "test" ]]; then
   shift
-  # Unit tests run under Wine: tools/unified/cross-build.sh test -p larp-hle --lib -- apu::
+  # Unit tests run under Wine: tools/nuggified/cross-build.sh test -p larp-hle --lib -- apu::
   export CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_RUNNER="${WINE:-wine}" WINEDEBUG="${WINEDEBUG:--all}"
   exec cargo test --locked "$@"
 fi

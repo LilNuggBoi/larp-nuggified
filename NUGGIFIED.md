@@ -1,4 +1,4 @@
-# larp-unified
+# larp-nuggified
 
 An **unofficial** fork of [LarpCity](https://git.larpcity.xyz/larpcity/larp) that adds a few targeted
 changes from other GPL-3.0 forks of the same compatibility layer. The goal is to fix the in-game audio
@@ -8,7 +8,7 @@ crackle seen on Linux/Proton (upstream reports
 
 - **Base:** LarpCity `v1.3.1-linux-rc.4`, commit `8e011c6809c5e4c0c1b7277e6011064da3fc4e16`
   (branch `release/linux-v1.3.1`). The first commit of this repository is that tree, unchanged.
-- **Changes:** one commit per port, listed in [CHANGELOG-UNIFIED.md](CHANGELOG-UNIFIED.md).
+- **Changes:** one commit per port, listed in [CHANGELOG-NUGGIFIED.md](CHANGELOG-NUGGIFIED.md).
 - **Status:** early testing on one Linux/AMD machine (Ryzen 5 7600, RX 7800 XT, GE-Proton11-16).
 
 ## Why
@@ -40,7 +40,7 @@ Check `play.log` for `audio decoder: Opus decoded on worker threads ... on=true`
 ## Building
 
 The build is a Windows `larp.exe`, cross-compiled on Linux and run under Proton, as upstream's own.
-See [`tools/unified/cross-build.sh`](tools/unified/cross-build.sh): Rust 1.98.1 (pinned in
+See [`tools/nuggified/cross-build.sh`](tools/nuggified/cross-build.sh): Rust 1.98.1 (pinned in
 `rust-toolchain.toml`) with the `x86_64-pc-windows-msvc` target, `clang-cl`, `lld-link`, `llvm-lib`,
 and an MSVC sysroot (for example one made by `xwin`). Without `dxc`, the script seeds
 `target/shader-replace/` from an official package's `bin/shader-replace/`.

@@ -1,8 +1,8 @@
-# Changelog (larp-unified)
+# Changelog (larp-nuggified)
 
 Changes on top of LarpCity `v1.3.1-linux-rc.4` (`8e011c68`). Newest first.
 
-## unified-0.1.0 — 2026-12-11
+## nuggified-0.1.0 — 2026-12-11
 
 ### Added
 - **Opus decode and sample-rate conversion (`xapu`) on worker threads.** Port of MiniXS v2.1 `apu.rs`
@@ -21,6 +21,10 @@ Changes on top of LarpCity `v1.3.1-linux-rc.4` (`8e011c68`). Newest first.
 - Linux, RX 7800 XT (RADV), Ryzen 5 7600, GE-Proton11-16, Series X profile, 30 fps cap, FG off.
   Car-and-crash stress test: crackle almost entirely gone; 10th-percentile fps 28.5 vs 25.7–27.5 on
   stock 1.2.6-rc.2 / 1.3.0. One short session; longer tests pending.
+
+### Repository
+- Removed LarpCity's GitHub workflows (mirrors to Codeberg/Radicle, issue triage, CI) and CODEOWNERS:
+  they need LarpCity's secrets and maintainers. Builds are made with `tools/nuggified/cross-build.sh`.
 
 ### Known
 - Under Wine, the decoder workers' `THREAD_PRIORITY_HIGHEST` maps to nice -3, below the title's
