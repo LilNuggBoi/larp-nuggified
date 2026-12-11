@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This is `larp-unified`, an unofficial community fork. It is not an official LarpCity build.**
+> It is LarpCity v1.3.1-linux-rc.4 plus a few targeted ports from MiniXS, aimed at the in-game audio
+> crackle on Linux/Proton. See **[UNIFIED.md](UNIFIED.md)** for what changed and why, and
+> **[CHANGELOG-UNIFIED.md](CHANGELOG-UNIFIED.md)** for the history. Report problems with this fork here,
+> not to LarpCity. Official LarpCity builds come only from https://git.larpcity.xyz/larpcity/larp/releases.
+
 # LarpCity (`larp`)
 
 [![CI](https://github.com/larpcity/larp/actions/workflows/ci.yml/badge.svg)](https://github.com/larpcity/larp/actions/workflows/ci.yml)
