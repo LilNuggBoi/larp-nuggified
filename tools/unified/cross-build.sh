@@ -19,6 +19,11 @@ if [[ ! -e target/shader-replace/.seeded ]]; then
   find target/shader-replace -type f -exec touch {} +
   touch target/shader-replace/.seeded
 fi
+if [[ -z "${DXC:-}" ]]; then
+  # No dxc: keep the seeded outputs newer than their sources (a checkout or rebase touches the
+  # sources). Only valid while this fork changes no shader source; set DXC to compile them for real.
+  find target/shader-replace -type f -exec touch {} +
+fi
 export CARGO_BUILD_TARGET=x86_64-pc-windows-msvc
 export CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_LINKER=lld-link
 export CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_RUSTFLAGS="-C target-cpu=x86-64-v3 -Clink-arg=/winsysroot:$MSVC_SYSROOT"
